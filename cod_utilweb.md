@@ -38,21 +38,21 @@ Recibe un localizador ademas del navegador en su construcción.
 
 
 ## Acciones complejas
-Para permitir la ejecucíon de acciones que iteren y de manera jerárquica (tiene acción hija). En nuestro caso implementaremos el recorrido de una lista o combo, seleccionando un elemento y llamando a la acción hija una vez realizado. 
+Permiten la ejecución de acciones que iteren e invoquen de manera jerárquica a otras (acción hija). En nuestro caso implementaremos el recorrido de una lista o combo, seleccionando un elemento y llamando a la acción hija una vez realizado. 
 
 Para permitir la notificación a acciones de nivel superior de ciertos eventos se utilizan excepciones:
 * Indicar que hemos terminado de procesar elementos pero no hemos vuelto a pagina anterior (class excepcionFinSinVolver)
-* Indicar que no hemos terminado de procesar elementos pero no hemos vuelto a pagina anterior (class excepcionVolverSinFin).
+* Indicar que no hemos terminado de procesar elementos y no hemos vuelto a pagina anterior (class excepcionVolverSinFin).
 
 Para permitir el almacenamiento del estado actual (punto donde nos encontrábamos en nuestro recorrido -de la combo por ejemplo) y en caso de error partir de ese punto y no del inicio, se incluye la clase estado (class estado)  
 
 ## Accion iterador de combo (class accionIteradorSelect(accionJerarquica))
 
-Esta acción recibe un localizador de una combo, acciónhija a ejecutar y va seleccionando cada elemento de la comboy llama a la acción hija. Incluyendo las siguientes funcionalidades adicionales: 
+Esta acción recibe un localizador de una combo, acciónhija a ejecutar y va seleccionando cada elemento de la combo y llama a la acción hija. Incluyendo las siguientes funcionalidades adicionales: 
 
-* Trata las excepciones antes expuestas, y en caso de tener una acción primera la llama al iniciar el proceso o recibir una excepción de las antes expuestas.
+* Trata las excepciones antes expuestas, y en caso de tener una acción primera la llama al iniciar el proceso y al recibir una excepción de las antes expuestas.
 
-* Mantiene el elemento último tratado en un estado deforma que si es relanzada partirá de dicho punto (esto permite relanzar en excepciones no controladas, dentro del proceso,podría ampliarse con estado persistente)
+* Mantiene el elemento último tratado en un estado, de forma que si es relanzada partirá de dicho punto (esto permite relanzar en excepciones no controladas-tolerancia a fallos).Se ha implementado para que funciones dentro del proceso, podría ampliarse con estado persistente.
 
 * Permite identificar limite inferior y superior de elementos a tratar en la combo (como si de una lista se tratara).   
 
