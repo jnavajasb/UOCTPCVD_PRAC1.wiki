@@ -5,7 +5,10 @@ Se procede a hacer una descripción de las mismas:
 Permite realizar una petición web (en este caso post) devolviendo el contenido (en texto). Utiliza libreria httplib.
 ## Libreria avanzada
 Partiendo de la librería de selenium se han desarrollado las siguientes elementos:
+***
 ###Localizador
+***
+
 Se abstrae el concepto de localizar un elemento del árbol DOM.Se realiza así para poder pasar un elemento a acciones sin estar ligado a que la página esté cargada (se mantendría referencia a un objeto que se crea/Destruye al navegar) .
  Se crea una clase abstracta base y se realizan dos clases herederas:
 
