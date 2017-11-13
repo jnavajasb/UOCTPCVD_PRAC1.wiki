@@ -53,5 +53,7 @@ Se ofrecen los siguientes DATASETS:
 * DATASET CIGNA [descripcion](ds_cigna)
   - Datos obtenidos el 2017/11/13 BARCELONA:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNAMAD.csv)
   - Datos obtenidos el 2017/11/13 MADRID:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNAMAD.csv)
+  - Datos obtenidos el 2017/11/13 otras provincias 1:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNAAUX1.csv)
+  - Datos obtenidos el 2017/11/13 otras provincias 2:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNAAUX2.csv)
 
 
