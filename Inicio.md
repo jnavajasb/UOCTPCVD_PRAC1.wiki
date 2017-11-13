@@ -42,6 +42,8 @@ Tanto los datos como el código se ofrecen para su uso libre bajo CC0: Public Do
 Opto por dar completa libertad en su uso dado que el código lo he generado yo (y así lo decido) y la información obtenida es pública.    
 
 ### 9. Código.
+ Los elementos constituyentes son los siguientes:
+* Libreria comun [utilweb](cod_utilweb)
 
 ### 10. Datasets.
 
