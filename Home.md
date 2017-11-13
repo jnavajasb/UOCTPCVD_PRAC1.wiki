@@ -42,9 +42,9 @@ Opto por dar completa libertad en su uso dado que el código lo he generado yo (
 
 ### 9. Código.
  Los elementos constituyentes son los siguientes:
-* Libreria comun utilWeb [wiki](cod_utilweb)
-* Obtencion de datos AEGON AJAX prueba1 [wiki](cod_prueba1)
-* Obtencion de datos CIGNA navegación prueba2 [wiki](cod_prueba2)
+* Libreria comun utilWeb [descripcion](cod_utilweb) [fuente](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/prueba1.py) 
+* Obtencion de datos AEGON AJAX prueba1 [descripcion](cod_prueba1) [fuente](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/utilWeb.py)
+* Obtencion de datos CIGNA navegación prueba2 [descripcion](cod_prueba2) [fuente](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/prueba2.py)
 
 ### 10. Datasets.
 Se ofrecen los siguientes DATASETS:
