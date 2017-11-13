@@ -13,12 +13,18 @@ Se realizo una investigación utilizando las utilidades de desarrollo de Chrome 
   - Campo de especialidad : _aegonmedicalsearch_WAR_aegonmedicalsearchportlet_especialida   
 
 Por ello, se simulo la petición (incluyendo los mismos campos de header y POST) y tras múltiples pruebas jugando con la librería httplib se consiguió realizar la solicitud.
-  El proceso realiza los siguientes bucles:
- 
+
+ El proceso realiza los siguientes bucles:
+* Por especialidad. Se ha intentado obtener lista de especialidades de la combo y usarla, pero ha dado problemas por encoding y de principio se deja vacio (mirese métodos de lanzamiento)
+* Por términos de búsqueda. De principio busca por cada una de las vocales : a , e ,i ,o, u (creemos esto cubre todo el conjunto de datos).
+* Paginas: De principio intenta hasta la página 20 (2000 resultados).
+
+El proceso intenta cada petición un mínimo de 5 veces.
+
 ***
 ## Funciones principales
 ***
-Partiendo de la librería de selenium se han desarrollado las siguientes elementos:
+La función main 
 
 ***
 ## Invocacion
