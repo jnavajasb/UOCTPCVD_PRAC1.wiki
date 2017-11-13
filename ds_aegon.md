@@ -12,6 +12,12 @@ Se ha procedido a volcar todos los campos obtenidos, pero procederemos a indicar
 * MT_preferente : indica si es proveedorpreferente (S/N)
 * MT_vip : indica si es proveedor para VIPS (S/N)
 
+Adicionalmente se ofrecen los siguientes obtenidos en el proceso de obtención:
+* ESTADO_2 : cadena de búsqueda :vocal a,e,i,o,u (cadena)
+* N : Posición en paginación (número)
+
+
+(datos codificados con UTF-8)
 Podrá haber entradas repetidas.
 
 ***
