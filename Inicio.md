@@ -7,16 +7,23 @@ Me he planteado obtener el conjunto de médicos por especialidades y provincia (
 * En algún tipo de estudio para ver la cobertura en los distintos territorios españoles.
 * Por alguna empresa del sector para compararlo con su cuadro,ya sea en agregados o individualmente.
 * Por comparadores de seguros médicos para aportar información adicional sin que tenga que realizar un estudio el propio usuario.   
+Para servir como ejercicio de web scrapping, he realizado dos programas distintos:
+* El primero obtiene los datos mediante una petición sencilla AJAX de la operadora AEGON.  
+* El segundo realiza una navegación por la web  de la aseguradora CIGNA.  
 ### 5. Contenido. 
-De principio me planteo obtener los siguientes datos:
+He obtenido los cuadros médicos de las dos aseguradoras para España, aportando la máxima información obtenida de las misma. Se han obtenido al menos los siguientes campos:    
 * Provincia
 * Especialidad
 * Nombre
 * Teléfono
 * Dirección (intentando separar código postal y localidad)
-* Y si es posible algún tipo de identificador único para un tratamiento fácil de duplicados.   
+* Fecha y hora de la obtención del dato.
+A la hora de utilizar los datos deberá tenerse en cuenta que no se asegura la unicidad de las entradas (si se elimina campo de fecha y hora),ya que:
+* los robots actúan con tolerancia a fallos, por lo que si se produce un error podría duplicarse una entrada.  
+* en el primer caso(AEGON) se realiza una búsqueda por cada vocal y especialidad, pudiendo aparecer un medico en más de un resultado de búsqueda.  
+Se ofrece una descripción más detallada de las columnas en el punto 10(datasets) y del proceso de obtención en el punto 9(código). 
 ### 6. Agradecimientos. 
-(Pondré las web de donde los he obtenido)
+Se agradece a AEGON y CIGNA por el uso que se ha realizado de sus webs. 
 ### 7. Inspiración.
 ### 8. Licencia.
 ### 9. Código.
