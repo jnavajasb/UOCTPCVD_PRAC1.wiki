@@ -37,7 +37,22 @@ Recibe un localizador ademas del navegador en su construcción.
 * Ejecuta lista de acciones pasadas en orden  (class accionMultiple)
 
 
-## Accion jerarquica
- 
+## Acciones complejas
+Para permitir la ejecucíon de acciones que iteren y de manera jerárquica (tiene acción hija). En nuestro caso implementaremos el recorrido de una lista o combo, seleccionando un elemento y llamando a la acción hija una vez realizado. 
 
+Para permitir la notificación a acciones de nivel superior de ciertos eventos se utilizan excepciones:
+* Indicar que hemos terminado de procesar elementos pero no hemos vuelto a pagina anterior (class excepcionFinSinVolver)
+* Indicar que no hemos terminado de procesar elementos pero no hemos vuelto a pagina anterior (class excepcionVolverSinFin).
+
+Para permitir el almacenamiento del estado actual (punto donde nos encontrábamos en nuestro recorrido -de la combo por ejemplo) y en caso de error partir de ese punto y no del inicio, se incluye la clase estado (class estado)  
+
+## Accion iterador de combo (class accionIteradorSelect(accionJerarquica))
+
+Esta acción recibe un localizador de una combo, acciónhija a ejecutar y va seleccionando cada elemento de la comboy llama a la acción hija. Incluyendo las siguientes funcionalidades adicionales: 
+
+* Trata las excepciones antes expuestas, y en caso de tener una acción primera la llama al iniciar el proceso o recibir una excepción de las antes expuestas.
+
+* Mantiene el elemento último tratado en un estado deforma que si es relanzada partirá de dicho punto (esto permite relanzar en excepciones no controladas, dentro del proceso,podría ampliarse con estado persistente)
+
+* Permite identificar limite inferior y superior de elementos a tratar en la combo (como si de una lista se tratara).   
 
