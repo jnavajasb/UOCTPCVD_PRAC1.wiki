@@ -19,10 +19,12 @@ He obtenido los cuadros médicos de las dos aseguradoras para España, aportando
 * Teléfono
 * Dirección (intentando separar código postal y localidad)
 * Fecha y hora de la obtención del dato.
-A la hora de utilizar los datos deberá tenerse en cuenta que no se asegura la unicidad de las entradas (si se elimina campo de fecha y hora),ya que:
+
+ A la hora de utilizar los datos deberá tenerse en cuenta que no se asegura la unicidad de las entradas (si se elimina campo de fecha y hora),ya que:
 * los robots actúan con tolerancia a fallos, por lo que si se produce un error podría duplicarse una entrada.  
 * en el primer caso(AEGON) se realiza una búsqueda por cada vocal y especialidad, pudiendo aparecer un medico en más de un resultado de búsqueda.  
-Se ofrece una descripción más detallada de las columnas en el punto 10(datasets) y del proceso de obtención en el punto 9(código). 
+
+ Se ofrece una descripción más detallada de las columnas en el punto 10(datasets) y del proceso de obtención en el punto 9(código). 
 ### 6. Agradecimientos. 
 Se agradece a AEGON y CIGNA por el uso que se ha realizado de sus webs. 
 ### 7. Inspiración.
