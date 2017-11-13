@@ -48,6 +48,7 @@ Opto por dar completa libertad en su uso dado que el código lo he generado yo (
 * Obtencion de datos CIGNA navegación prueba2 [wiki](cod_prueba2)
 
 ### 10. Datasets.
-
-
+Se ofrecen dos tipos de DATASETS:
+* DATASET AEGON [descripcion](ds_aegon)
+* DATASET CIGNA [descripcion](ds_cigna)
 
