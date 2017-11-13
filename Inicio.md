@@ -43,7 +43,9 @@ Opto por dar completa libertad en su uso dado que el código lo he generado yo (
 
 ### 9. Código.
  Los elementos constituyentes son los siguientes:
-* Libreria comun [utilweb](cod_utilweb)
+* Libreria comun utilWeb [wiki](cod_utilweb)
+* Obtencion de datos AEGON AJAX prueba1 [wiki](cod_prueba1)
+* Obtencion de datos CIGNA navegación prueba2 [wiki](cod_prueba2)
 
 ### 10. Datasets.
 
