@@ -47,7 +47,11 @@ Opto por dar completa libertad en su uso dado que el código lo he generado yo (
 * Obtencion de datos CIGNA navegación prueba2 [wiki](cod_prueba2)
 
 ### 10. Datasets.
-Se ofrecen dos tipos de DATASETS:
+Se ofrecen los siguientes DATASETS:
 * DATASET AEGON [descripcion](ds_aegon)
+  - Datos obtenidos el 2017/11/13 buscando por cada vocal:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETAEGON.CSV)
 * DATASET CIGNA [descripcion](ds_cigna)
+  - Datos obtenidos el 2017/11/13 BARCELONA:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNABAR.CSV)
+  - Datos obtenidos el 2017/11/13 MADRID:[data](https://github.com/jnavajasb/UOCTPCVD_PRAC1/blob/master/DATASETCIGNAMAD.CSV)
+
 
