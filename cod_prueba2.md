@@ -5,20 +5,22 @@ Este es un programa principal con su metodo main que obtiene los datos. Se proce
 ## Proceso para la obtención de datos 
 ***
 
- En este caso se realiza una simulación de navegación en la web de CIGNA (http://www.cignasalud.es/directorio_medico/es).
+ En este caso el robot navega en la web de CIGNA (http://www.cignasalud.es/directorio_medico/es).
  Los pasos a realizar son los siguientes:
 1. Navegamos a la pagina indicada y seleccionamos en la combo la opción de aún no soy cliente.
-2. Seleccionamos de la combo de provincias el siguiente elemento.
-3. Seleccionamos de la combo de especialidades el siguiente elemento.
+2. Seleccionamos de la combo de provincias el elemento correspondiente (si se ha terminado niveles inferiores el siguiente,sino el actual).
+3. Seleccionamos de la combo de especialidades el elemento correspondiente (si se ha terminado niveles inferiores el siguiente,sino el actual).
 4. Pulsamos boton buscar.
 5. Tras ejecutar la petición aparece un listado on 5 elementos, pero inspeccionando la página se ve que está el conjunto de resultados oculto (la paginación no realiza peticiones, simplemente muestra/oculta).    
-6. Tras almacenar los resultados volvemos alpunto 1
+6. Tras almacenar los resultados indicamos hemos procesado elementos y volvemos al punto 1. 
 
+ Para realizar dicha funcionalidad se utiliza la librería de utillweb desarrollada basada en selenium. Se le dota de tolerancia a fallos relanzando el proceso en caso de errores. 
+   
+***
+## Funciones/clases principales
+***
+### main
 
- 
-***
-## Funciones principales
-***
 ### main
 La función main se divide en cuatro bloques principales:
 * Definición de argumentos en linea. 
