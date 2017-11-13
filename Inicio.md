@@ -1,16 +1,17 @@
-# Tipología y ciclo de vida de datos : Practica 1. Cuadros médicos
-### (Obtención de un conjunto de datos mediante tecnologías de web scraping)
+# Tipología y ciclo de vida de datos (master UOC): Practica 1. Cuadros médicos
+### (Obtención de un conjunto de datos medicos mediante tecnologías de web scraping)
 ## Autor: Jesús Navajas Briones
 ![Cuadromedico](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQowzLXO5U7rf0WsIQgJRj1GvLQMK1sVFdWTumUDKfv_6Y8O5tSdw)
-### 4. Contexto. 
-Me he planteado obtener el conjunto de médicos por especialidades y provincia (al menos) de cuadros médicos de aseguradoras privadas publicadas en web. Dichos datos creo podrían utilizarse en diferentes ámbitos:
-* En algún tipo de estudio para ver la cobertura en los distintos territorios españoles.
-* Por alguna empresa del sector para compararlo con su cuadro,ya sea en agregados o individualmente.
-* Por comparadores de seguros médicos para aportar información adicional sin que tenga que realizar un estudio el propio usuario.
 
- Para servir como ejercicio de web scrapping, he realizado dos programas distintos:
+### 4. Contexto. 
+
+Me he planteado obtener el conjunto de médicos por especialidades y provincia (al menos) de cuadros médicos de aseguradoras privadas publicadas en web. 
+
+ Creo la principal finalidad es servir para mi aprendizaje dentro del master, por ello he optado por realizar dos programas distintos:
+
 * El primero obtiene los datos mediante una petición sencilla AJAX de la operadora AEGON.  
 * El segundo realiza una navegación por la web  de la aseguradora CIGNA.  
+
 ### 5. Contenido. 
 He obtenido los cuadros médicos de las dos aseguradoras para España, aportando la máxima información obtenida de las misma. Se han obtenido al menos los siguientes campos:    
 * Provincia
@@ -31,10 +32,17 @@ Se agradece a AEGON y CIGNA por el uso que se ha realizado de sus webs:
 * http://www.cignasalud.es/directorio_medico/es
 
 ### 7. Inspiración.
+Creo los datos podrían utilizarse en diferentes ámbitos:
+* En algún tipo de estudio para ver la cobertura en los distintos territorios españoles.
+* Por alguna empresa del sector para compararlo con su cuadro,ya sea en agregados o individualmente.
+* Por comparadores de seguros médicos para aportar información adicional sin que tenga que realizar un estudio el propio usuario.
 
 ### 8. Licencia.
+Tanto los datos como el código se ofrecen para su uso libre bajo CC0: Public Domain License.
+Opto por dar completa libertad en su uso dado que el código lo he generado yo (y así lo decido) y la información obtenida es pública.    
 
 ### 9. Código.
+
 ### 10. Datasets.
 
 
