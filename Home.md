@@ -19,7 +19,6 @@ He obtenido los cuadros médicos de las dos aseguradoras para España, aportando
 * Nombre
 * Teléfono
 * Dirección (intentando separar código postal y localidad)
-* Fecha y hora de la obtención del dato.
 
  A la hora de utilizar los datos deberá tenerse en cuenta que no se asegura la unicidad de las entradas (si se elimina campo de fecha y hora),ya que:
 * los robots actúan con tolerancia a fallos, por lo que si se produce un error podría duplicarse una entrada.  
