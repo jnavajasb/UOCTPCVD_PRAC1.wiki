@@ -26,9 +26,14 @@ He obtenido los cuadros médicos de las dos aseguradoras para España, aportando
 
  Se ofrece una descripción más detallada de las columnas en el punto 10(datasets) y del proceso de obtención en el punto 9(código). 
 ### 6. Agradecimientos. 
-Se agradece a AEGON y CIGNA por el uso que se ha realizado de sus webs. 
+Se agradece a AEGON y CIGNA por el uso que se ha realizado de sus webs:
+* https://www.aegon.es
+* http://www.cignasalud.es/directorio_medico/es
+
 ### 7. Inspiración.
+
 ### 8. Licencia.
+
 ### 9. Código.
 ### 10. Datasets.
 
