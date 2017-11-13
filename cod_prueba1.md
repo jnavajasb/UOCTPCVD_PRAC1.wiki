@@ -24,7 +24,15 @@ El proceso intenta cada petición un mínimo de 5 veces.
 ***
 ## Funciones principales
 ***
-La función main 
+### main
+La función main se divide en tres bloques principales:
+* Inicialización de valores. Se establecen valores de los header y parametros de la petición HTTP. 
+* Bucles de peticiones. Cambia parametros y realiza peticiones mediante clase navegador1 de utilWeb. Almacena los resultados tras procesar el JSON y acceder a RES->R en listas dentro de un diccionario por parametros de petición. 
+* Posproceso y escritura a disco. En este punto procesa las listas incluyendo los parámetros de petición como campos ESTADO1 y ESTADO2 en cada elemento y convirtiendolos en diccionarios planos (tienen niveles de anidamiento). Estolo realizacon los metodos  procesaElem y _procesaElem2 (escribiendo finalmente con librería unicodecsv.
+
+
+### Escritura a fichero
+ 
 
 ***
 ## Invocacion
