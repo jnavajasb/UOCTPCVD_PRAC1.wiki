@@ -6,7 +6,7 @@
 Me he planteado obtener el conjunto de médicos por especialidades y provincia (al menos) de cuadros médicos de aseguradoras privadas publicadas en web. Dichos datos creo podrían utilizarse en diferentes ámbitos:
 * En algún tipo de estudio para ver la cobertura en los distintos territorios españoles.
 * Por alguna empresa del sector para compararlo con su cuadro,ya sea en agregados o individualmente.
-* Por comparadores de seguros médicos para aportar información adicional sin que tenga que realizar un estudio el propio usuario.   
+* Por comparadores de seguros médicos para aportar información adicional sin que tenga que realizar un estudio el propio usuario.
 Para servir como ejercicio de web scrapping, he realizado dos programas distintos:
 * El primero obtiene los datos mediante una petición sencilla AJAX de la operadora AEGON.  
 * El segundo realiza una navegación por la web  de la aseguradora CIGNA.  
